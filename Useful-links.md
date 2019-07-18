@@ -1,0 +1,1 @@
+Use https://thisdavej.com/copy-table-in-excel-and-paste-as-a-markdown-table/ to convert excel rows to markdown table
