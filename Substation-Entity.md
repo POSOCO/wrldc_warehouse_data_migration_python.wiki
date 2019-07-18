@@ -14,6 +14,8 @@
 ## Associated Substation (ASSOCIATE_SUBSTATION)
 ```ID, SUBSTATION_NAME, TYPE_AC_DC, TYPE_CONVENTIONAL_SAS, LATITUDE, LONGITUDE, LOCATION_ID, BUS_BAR_SCHEME, VOLTAGE_LEVEL, DATE_OF_COMMISSIONING, DATE_OF_DECOMMISSIONING, DATE_OF_COD, CONTROL_ROOM_CONTACT_NUMBER, CONTROL_ROOM_EMAIL_ID, CREATED_BY, CREATED_DATE, MODIFED_DATE, SUB_ID, NO_OF_BUS, PSPFLAG, NLDCFLAG, NLDC_ORD, NO_OF_AUX_BUS, NO_OF_TRANS_BUS```
 
+For getting the voltage information, see the [Element Type and Voltage Information](https://github.com/POSOCO/wrldc_warehouse_data_migration_python/wiki/Element-Type-and-Voltage-Information) page
+
 | column_name                    | column_type        | nullable |
 |--------------------------------|--------------------|----------|
 | ID                             | NUMBER(38,0)       | No       |
