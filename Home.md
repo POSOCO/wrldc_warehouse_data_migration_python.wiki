@@ -1,3 +1,7 @@
 Welcome to the wrldc_warehouse_data_migration_python wiki!
 
 All the element types, station types, configuration options etc., are stored in _MASTER tables
+
+## Issues found in master database
+* Owner name duplication found in OWNER table with ids 18, 20 of Owner RIPL. Owner 20 can be safely deleted.
+* Some states like 'ISGS', 'Other Region' have Region Id 0, but no Region with region Id 0 is present.
