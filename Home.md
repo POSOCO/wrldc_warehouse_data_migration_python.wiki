@@ -6,3 +6,4 @@ All the element types, station types, configuration options etc., are stored in 
 * Owner name duplication found in OWNER table with ids 18, 20 of Owner RIPL. Owner 20 can be safely deleted.
 * Some states like 'ISGS', 'Other Region' have Region Id 0, but Region with region Id 0 is not present.
 * Koradi - 400KV associate_substation with id 84 has major substation Id of 72 which is not present. Need to remove this substation from db
+* Substation Owner WebUatId has associate substation id as 91 but associate substation with id 91 is not present
