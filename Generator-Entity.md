@@ -1,5 +1,6 @@
 ## GENERATING_STATION
-Generating station information can be found at ```GENERATING_STATION``` table
+Generating station information can be found at ```GENERATING_STATION``` table. **Owners** can be found in ENTITY_ENTITY_RELN with parent entity as GENERATING_STATION. 
+Columns of interest are ID, GENERATING_STATION_NAME, CLASSIFICATION_ID, STATE_ID, STATION_TYPE, FUEL
 
 | name                           | type               | nullable |
 |--------------------------------|--------------------|----------|
@@ -73,6 +74,18 @@ Generating station information can be found at ```GENERATING_STATION``` table
 | OWNER_FLAG                     | NUMBER(38,0)       | Yes      |
 | IS_READABLE_FROM_STATE_FILE    | NUMBER(38,0)       | Yes      |
 | CONSIDER_REPORT_VALUE_FROM     | NUMBER(38,0)       | Yes      |
+
+## CLASSIFICATION_MASTER
+Classification of generating station can be found here
+
+| name           | type              | nullable |
+|----------------|-------------------|----------|
+| ID             | NUMBER(38,0)      | No       |
+| CLASSIFICATION | VARCHAR2(50 BYTE) | Yes      |
+| CREATED_DATE   | TIMESTAMP(6)      | Yes      |
+| CREATED_BY     | VARCHAR2(50 BYTE) | Yes      |
+| MODIFIED_DATE  | TIMESTAMP(6)      | Yes      |
+| MODIFIED_BY    | VARCHAR2(50 BYTE) | Yes      |
 
 ## STAGE
 Generating stages can be found at ```STAGE``` table
