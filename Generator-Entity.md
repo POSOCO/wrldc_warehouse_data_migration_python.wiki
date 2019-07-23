@@ -93,6 +93,9 @@ select ID, PARENT_ENTITY_ATTRIBUTE_ID, CHILD_ENTITY_ATTRIBUTE_ID from ENTITY_ENT
 ```
 ## STAGE
 Generating stages can be found at ```STAGE``` table
+``` sql
+select ID, STAGE_NAME, FK_GENERATING_STATION from STAGE
+```
 
 | name                          | type               | nullable |
 |-------------------------------|--------------------|----------|
