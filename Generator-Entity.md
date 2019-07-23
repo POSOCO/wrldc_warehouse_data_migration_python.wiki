@@ -117,6 +117,9 @@ select ID, STAGE_NAME, FK_GENERATING_STATION from STAGE
 
 ## GENERATING_UNIT
 Generating unit information can be found at ```GENERATING_UNIT``` table
+```sql
+select ID, FK_GENERATING_STATION, FK_STAGE, UNIT_NUMBER, UNIT_NAME, GENERATING_VOLTAGE_KV, GENERATION_HIGH_VOLTAGE_KV, MVA_CAPACITY, INSTALLED_CAPACITY, DATETIME_OF_COMMISSIONING, DATETIME_OF_COD, DATETIME_OF_DECOMMISSIONING from GENERATING_UNIT
+```
 
 | name                           | type               | nullable |
 |--------------------------------|--------------------|----------|
