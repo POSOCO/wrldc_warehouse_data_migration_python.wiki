@@ -1,6 +1,9 @@
 ## GENERATING_STATION
 Generating station information can be found at ```GENERATING_STATION``` table. 
 Columns of interest are ID, GENERATING_STATION_NAME, CLASSIFICATION_ID, STATE_ID, STATION_TYPE, FUEL
+```sql
+SELECT ID, GENERATING_STATION_NAME, CLASSIFICATION_ID, STATE_ID, STATION_TYPE, FUEL from GENERATING_STATION
+```
 
 | name                           | type               | nullable |
 |--------------------------------|--------------------|----------|
@@ -77,6 +80,9 @@ Columns of interest are ID, GENERATING_STATION_NAME, CLASSIFICATION_ID, STATE_ID
 
 ## CLASSIFICATION_MASTER
 Classification of generating station can be found here
+```sql
+select ID, CLASSIFICATION from CLASSIFICATION_MASTER
+```
 
 | name           | type              | nullable |
 |----------------|-------------------|----------|
