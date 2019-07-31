@@ -20,3 +20,8 @@ SELECT MIN(ID), MIN(BUS_NAME), MIN(BUS_NUMBER), MIN(VOLTAGE), MIN(FK_SUBSTATION_
 group by num_ss HAVING COUNT(NUM_SS)>1
 ```
 Upon examining it is found that the transfer bus and bus are stored this way. The only distinction was the name of the bus. The type column of the bus element needs to be used for this purpose
+
+* It is found that BusReactor names are not unique. This can be checked with 
+```sql
+select min(REACTOR_NAME), min(id), min(REACTOR_NAME), count(REACTOR_NAME) from BUS_REACTOR group by REACTOR_NAME having count(REACTOR_NAME)>1
+```
