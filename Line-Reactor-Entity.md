@@ -2,6 +2,10 @@
 ```sql
 SELECT ID, FK_LINE_ID, FK_SUBSTATION, MVAR_CAPACITY, DATETIME_OF_COMMISSIONING, DATETIME_OF_COD, DATETIME_OF_DECOMMISSIONING, LOCATION_ID, REACTOR_NAME, ISCONVERTIBLE, ISSWITCHABLE FROM REPORTING_WEB_UI_UAT.LINE_REACTOR WHERE LINE_TYPE_ID=2
 ```
+FK_SUBSTATION is foreign key to ASSOCIATE_SUBSTATION
+
+FK_LINE_ID is foreign key to AC_TRANSMISSION_LINE_CIRCUIT
+
 | column                         | type               | nullable |
 |--------------------------------|--------------------|----------|
 | ID                             | NUMBER(38,0)       | Yes      |
