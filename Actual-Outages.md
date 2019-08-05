@@ -65,3 +65,13 @@ select ID, OUTAGE_TYPE_ID, REASON from REPORTING_WEB_UI_UAT.OUTAGE_REASON
 | ID             | NUMBER              | No       |
 | OUTAGE_TYPE_ID | NUMBER(38,0)        | No       |
 | REASON         | VARCHAR2(2000 BYTE) | Yes      |
+## SHUTDOWN_OUTAGE_TAG
+Maps to SHUTDOWN_TAG_ID of REAL_TIME_OUTAGE
+```sql
+select ID, NAME, SHUTDOWN_OUTAGE_TYPE_ID from REPORTING_WEB_UI_UAT.SHUTDOWN_OUTAGE_TAG
+```
+| name                    | type               | nullable |
+|-------------------------|--------------------|----------|
+| ID                      | NUMBER(38,0)       | No       |
+| NAME                    | VARCHAR2(100 BYTE) | No       |
+| SHUTDOWN_OUTAGE_TYPE_ID | NUMBER             | Yes      |
