@@ -1,0 +1,38 @@
+## REPORTING_WEB_UI_UAT.REAL_TIME_OUTAGE
+```sql
+select ID, ENTITY_ID, ELEMENT_ID, OUTAGE_DATE, OUTAGE_TIME, REVIVED_DATE, REVIVED_TIME, CREATED_DATE, MODIFIED_DATE, OUTAGE_REMARKS, SHUT_DOWN_TYPE, REASON_ID, IS_DELETED, REVIVAL_REMARKS, REGION_ID, ELEMENTNAME, SHUTDOWNREQUEST_ID, SHUTDOWN_TAG_ID from REPORTING_WEB_UI_UAT.real_time_outage
+```
+| name                          | type               | nullable |
+|-------------------------------|--------------------|----------|
+| ID                            | NUMBER(38,0)       | No       |
+| ENTITY_ID                     | NUMBER(38,0)       | No       |
+| ELEMENT_ID                    | NUMBER(38,0)       | No       |
+| OUTAGE_DATE                   | DATE               | No       |
+| OUTAGE_TIME                   | VARCHAR2(20 BYTE)  | No       |
+| EXPECTED_DATE                 | DATE               | Yes      |
+| EXPECTED_TIME                 | VARCHAR2(20 BYTE)  | Yes      |
+| REVIVED_DATE                  | DATE               | Yes      |
+| REVIVED_TIME                  | VARCHAR2(20 BYTE)  | Yes      |
+| OPENING_CODE                  | VARCHAR2(500 BYTE) | Yes      |
+| CLOSING_CODE                  | VARCHAR2(500 BYTE) | Yes      |
+| RELAY_INDICATION_SENDING_ID   | NUMBER(38,0)       | Yes      |
+| RELAY_INDICATION_RECIEVING_ID | NUMBER(38,0)       | Yes      |
+| LOAD_OR_GENERATORTEXT         | NUMBER(38,0)       | Yes      |
+| CREATED_DATE                  | TIMESTAMP(6)       | Yes      |
+| MODIFIED_DATE                 | TIMESTAMP(6)       | Yes      |
+| OUTAGE_REMARKS                | VARCHAR2(500 BYTE) | Yes      |
+| SHUT_DOWN_TYPE                | NUMBER(38,0)       | No       |
+| REASON_ID                     | NUMBER(38,0)       | No       |
+| IS_DELETED                    | CHAR(1 BYTE)       | Yes      |
+| CREATED_BY                    | NUMBER(38,0)       | Yes      |
+| MODIFIED_BY                   | NUMBER(38,0)       | Yes      |
+| REVIVAL_REMARKS               | VARCHAR2(500 BYTE) | Yes      |
+| REGION_ID                     | NUMBER             | No       |
+| ELEMENTNAME                   | VARCHAR2(200 BYTE) | Yes      |
+| SHUTDOWNREQUEST_ID            | NUMBER             | Yes      |
+| LOAD_AFFECTED                 | NUMBER             | Yes      |
+| LOAD_AFFECTED_AREA            | VARCHAR2(100 BYTE) | Yes      |
+| GENERATION_AFFECTED           | NUMBER             | Yes      |
+| IS_LOAD_OR_GEN_AFFECTED       | NUMBER(38,0)       | Yes      |
+| GENERATION_AFFECTED_PLANT     | VARCHAR2(200 BYTE) | Yes      |
+| SHUTDOWN_TAG_ID               | NUMBER(38,0)       | Yes      |
