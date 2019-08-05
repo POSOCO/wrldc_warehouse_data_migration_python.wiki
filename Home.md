@@ -25,3 +25,10 @@ Upon examining it is found that the transfer bus and bus are stored this way. Th
 ```sql
 select min(REACTOR_NAME), min(id), min(REACTOR_NAME), count(REACTOR_NAME) from BUS_REACTOR group by REACTOR_NAME having count(REACTOR_NAME)>1
 ```
+
+* It is found that the combination of ```STATION_ID, BAY_TYPE_ID, SOURCE_ENTITY_TYPE, SOURCE_ID, DESTINATION_ENTITY_TYPE, DESTINATION_ID``` is not unique in BAT table. This can be verified by the following query
+```sql
+SELECT MIN(ID), MIN(BAY_NAME), NUM_SS, COUNT(NUM_SS), LISTAGG(ID, ', ') WITHIN GROUP (ORDER BY ID) FROM 
+(SELECT ID, BAY_NAME, (STATION_ID || BAY_TYPE_ID || SOURCE_ENTITY_TYPE || SOURCE_ID || DESTINATION_ENTITY_TYPE || DESTINATION_ID) AS NUM_SS FROM BAY WHERE 1=1 AND BAY_NUMBER IS NOT NULL AND ID IS NOT NULL) 
+group by NUM_SS HAVING COUNT(NUM_SS)>1
+```
