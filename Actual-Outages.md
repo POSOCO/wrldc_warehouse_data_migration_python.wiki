@@ -75,3 +75,15 @@ select ID, NAME, SHUTDOWN_OUTAGE_TYPE_ID from REPORTING_WEB_UI_UAT.SHUTDOWN_OUTA
 | ID                      | NUMBER(38,0)       | No       |
 | NAME                    | VARCHAR2(100 BYTE) | No       |
 | SHUTDOWN_OUTAGE_TYPE_ID | NUMBER             | Yes      |
+## SHUTDOWN_OUTAGE_TYPE
+Maps to SHUTDOWN_OUTAGE_TYPE_ID of SHUTDOWN_OUTAGE_TAG
+```sql
+select ID, NAME, CATEGORY, IS_APPROVED, IS_GENERATOR from REPORTING_WEB_UI_UAT.SHUTDOWN_OUTAGE_TYPE
+```
+| name         | type               | nullable |
+|--------------|--------------------|----------|
+| ID           | NUMBER(38,0)       | No       |
+| NAME         | VARCHAR2(100 BYTE) | No       |
+| CATEGORY     | VARCHAR2(20 BYTE)  | No       |
+| IS_APPROVED  | NUMBER(1,0)        | Yes      |
+| IS_GENERATOR | NUMBER(1,0)        | Yes      |
