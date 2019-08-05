@@ -39,3 +39,8 @@ SELECT MIN(ID), MIN(BAY_NAME), NUM_SS, COUNT(NUM_SS), LISTAGG(ID, ', ') WITHIN G
 (SELECT ID, BAY_NAME, (STATION_ID || BAY_NUMBER) AS NUM_SS FROM BAY WHERE 1=1 AND BAY_NUMBER IS NOT NULL AND ID IS NOT NULL) 
 group by NUM_SS HAVING COUNT(NUM_SS)>1
 ```
+
+* It is found that id is not unique in BAT table. This can be verified by the following query
+```sql
+SELECT MIN(ID), MIN(BAY_NAME), COUNT(ID) FROM bay group by id HAVING COUNT(id)>1
+```
