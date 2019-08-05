@@ -3,10 +3,11 @@
 select ID, ENTITY_ID, ELEMENT_ID, OUTAGE_DATE, OUTAGE_TIME, REVIVED_DATE, REVIVED_TIME, CREATED_DATE, MODIFIED_DATE, OUTAGE_REMARKS, SHUT_DOWN_TYPE, REASON_ID, IS_DELETED, REVIVAL_REMARKS, REGION_ID, ELEMENTNAME, SHUTDOWNREQUEST_ID, SHUTDOWN_TAG_ID from REPORTING_WEB_UI_UAT.real_time_outage
 ```
 ```sql
-select rto.ID, tag.name, rto.ENTITY_ID, rto.ELEMENT_ID, rto.OUTAGE_DATE, rto.OUTAGE_TIME, rto.REVIVED_DATE, rto.REVIVED_TIME, rto.CREATED_DATE, rto.MODIFIED_DATE, rto.OUTAGE_REMARKS, rto.SHUT_DOWN_TYPE, rto.REASON_ID, rto.IS_DELETED, rto.REVIVAL_REMARKS, rto.REGION_ID, rto.ELEMENTNAME, rto.SHUTDOWNREQUEST_ID, rto.SHUTDOWN_TAG_ID, reas.reason 
+select rto.ID, tag.name as tag, sd_type.name as type, rto.ENTITY_ID, rto.ELEMENT_ID, rto.OUTAGE_DATE, rto.OUTAGE_TIME, rto.REVIVED_DATE, rto.REVIVED_TIME, rto.CREATED_DATE, rto.MODIFIED_DATE, rto.OUTAGE_REMARKS, rto.SHUT_DOWN_TYPE, rto.REASON_ID, rto.IS_DELETED, rto.REVIVAL_REMARKS, rto.REGION_ID, rto.ELEMENTNAME, rto.SHUTDOWNREQUEST_ID, rto.SHUTDOWN_TAG_ID, reas.reason 
 from REPORTING_WEB_UI_UAT.real_time_outage rto
 left join REPORTING_WEB_UI_UAT.outage_reason reas on reas.id = rto.reason_id 
 left join REPORTING_WEB_UI_UAT.shutdown_outage_tag tag on tag.id = rto.shutdown_tag_id 
+left join REPORTING_WEB_UI_UAT.shutdown_outage_type sd_type on sd_type.id = rto.shut_down_type
 ```
 | name                          | type               | nullable |
 |-------------------------------|--------------------|----------|
