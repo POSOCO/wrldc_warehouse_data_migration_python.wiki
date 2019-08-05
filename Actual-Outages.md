@@ -1,4 +1,4 @@
-## REPORTING_WEB_UI_UAT.REAL_TIME_OUTAGE
+## REAL_TIME_OUTAGE
 ```sql
 select ID, ENTITY_ID, ELEMENT_ID, OUTAGE_DATE, OUTAGE_TIME, REVIVED_DATE, REVIVED_TIME, CREATED_DATE, MODIFIED_DATE, OUTAGE_REMARKS, SHUT_DOWN_TYPE, REASON_ID, IS_DELETED, REVIVAL_REMARKS, REGION_ID, ELEMENTNAME, SHUTDOWNREQUEST_ID, SHUTDOWN_TAG_ID from REPORTING_WEB_UI_UAT.real_time_outage
 ```
@@ -36,3 +36,13 @@ select ID, ENTITY_ID, ELEMENT_ID, OUTAGE_DATE, OUTAGE_TIME, REVIVED_DATE, REVIVE
 | IS_LOAD_OR_GEN_AFFECTED       | NUMBER(38,0)       | Yes      |
 | GENERATION_AFFECTED_PLANT     | VARCHAR2(200 BYTE) | Yes      |
 | SHUTDOWN_TAG_ID               | NUMBER(38,0)       | Yes      |
+
+## OUTAGE_REASON
+```sql
+select ID, OUTAGE_TYPE_ID, REASON from REPORTING_WEB_UI_UAT.OUTAGE_REASON
+```
+| name           | type                | nullable |
+|----------------|---------------------|----------|
+| ID             | NUMBER              | No       |
+| OUTAGE_TYPE_ID | NUMBER(38,0)        | No       |
+| REASON         | VARCHAR2(2000 BYTE) | Yes      |
