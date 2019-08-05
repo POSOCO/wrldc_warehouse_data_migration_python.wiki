@@ -37,6 +37,24 @@ select ID, ENTITY_ID, ELEMENT_ID, OUTAGE_DATE, OUTAGE_TIME, REVIVED_DATE, REVIVE
 | GENERATION_AFFECTED_PLANT     | VARCHAR2(200 BYTE) | Yes      |
 | SHUTDOWN_TAG_ID               | NUMBER(38,0)       | Yes      |
 
+## ENTITY_MASTER
+Maps to ENTITY_ID OF REAL_TIME_OUTAGE
+```sql
+select ID, ENTITY_NAME, IS_OUTAGE_ENTITY FROM REPORTING_WEB_UI_UAT.ENTITY_MASTER
+```
+| name             | type              | nullable |
+|------------------|-------------------|----------|
+| ID               | NUMBER(38,0)      | No       |
+| ENTITY_NAME      | VARCHAR2(50 BYTE) | Yes      |
+| STATE_ID         | NUMBER(38,0)      | Yes      |
+| TYPE             | VARCHAR2(50 BYTE) | Yes      |
+| CREATED_BY       | VARCHAR2(50 BYTE) | Yes      |
+| CREATED_DATE     | TIMESTAMP(6)      | Yes      |
+| MODIFIED_BY      | VARCHAR2(50 BYTE) | Yes      |
+| MODIFIED_DATE    | TIMESTAMP(6)      | Yes      |
+| REGION_ID        | NUMBER            | Yes      |
+| IS_OUTAGE_ENTITY | NUMBER(38,0)      | Yes      |
+| DISPLAY_ORDER    | NUMBER(38,0)      | Yes      |
 ## OUTAGE_REASON
 ```sql
 select ID, OUTAGE_TYPE_ID, REASON from REPORTING_WEB_UI_UAT.OUTAGE_REASON
