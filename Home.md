@@ -4,15 +4,13 @@ All the element types, station types, configuration options etc., are stored in 
 
 ## Issues found in master database
 * Owner name duplication found in OWNER table with ids 18, 20 of Owner RIPL. Owner 20 can be safely deleted.
-* Some states like 'ISGS', 'Other Region' have Region Id 0, but Region with region Id 0 is not present.
+* The states 'ISGS', 'Other Region' have Region Id 0, but Region with region Id 0 is not present.
 * Koradi - 400KV associate_substation with id 84 has major substation Id of 72 which is not present. We cant remove this substation also since 3 Ac Transmission lines refer to this substation.
-* Substation Owner WebUatId has associate substation id as 91 but associate substation with id 91 is not present
-* 208 ac trans line not present but referred in ckt row with webuat id of 343, 345, 346, 347. All these are of substation Koradi - 400KV referred above
+* ac trans line with id 208 not present but referred in ckt row with webuat id of 343, 345, 346, 347. All these are of substation Koradi - 400KV referred above
 * It is found that bus name is being duplicated in BUS table using the query
 ```sql
 select min(bus_name), min(id), min(bus_name), count(bus_name) from bus group by BUS_NAME having count(bus_name)>1
 ```
-This needs to be taken up with vendor, since having duplicate names is not desirable
 * It is found that bus number and substationId combination is not unique for 51 rows in the BUS table using the query
 ```sql
 SELECT MIN(ID), MIN(BUS_NAME), MIN(BUS_NUMBER), MIN(VOLTAGE), MIN(FK_SUBSTATION_ID), COUNT(NUM_SS) FROM 
