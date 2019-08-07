@@ -38,7 +38,7 @@ SELECT MIN(ID), MIN(BAY_NAME), NUM_SS, COUNT(NUM_SS), LISTAGG(ID, ', ') WITHIN G
 group by NUM_SS HAVING COUNT(NUM_SS)>1
 ```
 
-* It is found that id is not unique in BAT table. This can be verified by the following query
+* It is found that id is not unique in BAY table. This can be verified by the following query
 ```sql
 SELECT MIN(ID), MIN(BAY_NAME), COUNT(ID) FROM bay group by id HAVING COUNT(id)>1
 ```
