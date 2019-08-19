@@ -61,3 +61,9 @@
 | NLDC_REMARKS                | VARCHAR2(500 BYTE) | Yes      |
 | NLDC_STATUS_ID              | NUMBER             | Yes      |
 | OTHER_REMARKS               | VARCHAR2(500 BYTE) | Yes      |
+
+## SQL queries
+### Executed outages for an OCC meeting
+```sql
+select count(*) from REAL_TIME_OUTAGE where SHUTDOWNREQUEST_ID in (select id from SHUTDOWN_REQUEST where OCC_ID = 8);
+```
