@@ -7,10 +7,14 @@
 * Executed/Proposed
 
 ### Actual Outages
-Refer [https://github.com/POSOCO/wrldc_warehouse_data_migration_python/wiki/Actual-Outages](https://github.com/POSOCO/wrldc_warehouse_data_migration_python/wiki/Actual-Outages)
+* Refer [https://github.com/POSOCO/wrldc_warehouse_data_migration_python/wiki/Actual-Outages](https://github.com/POSOCO/wrldc_warehouse_data_migration_python/wiki/Actual-Outages)
+* Whether an outage request is executed can be found out by searching the ```SHUTDOWNREQUEST_ID``` column of the ```REAL_TIME_OUTAGE``` table.
 
 ### Outage Requests
-Table = ```SHUTDOWN_REQUEST```
+* Table = ```SHUTDOWN_REQUEST```
+* OCC details can be navigated via ```OCC_ID``` key mapped to ```OCC_MASTER``` table
+* Whether outage is approved, can be found from ```SHUTDOWN_STATUS``` table using ```STATUS_ID``` column. Hence approved outages can be found by searching for status id with status as *Approved*
+
 
 | name                        | type               | nullable |
 |-----------------------------|--------------------|----------|
