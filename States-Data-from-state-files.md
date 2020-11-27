@@ -14,3 +14,7 @@ state file daily generation MU data is present in ```REPORTING_UAT.STATE_ENTITIE
 SELECT x.* FROM REPORTING_UAT.STATE_ENTITIES_GENERATION x
 ORDER BY x.DATE_KEY DESC
 ```
+all the generating stations used in reporting software are stored in ```REPORTING_UAT.DIM_GENERATING_STATION``` master table
+```sql
+SELECT x.*,x.ROWID FROM REPORTING_UAT.DIM_GENERATING_STATION x
+```
