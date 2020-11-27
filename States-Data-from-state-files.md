@@ -8,7 +8,7 @@ state file hourly data is present in ```REPORTING_UAT.STG_STATE_DATA_HOURLY``` t
 ```sql
 SELECT x.* FROM REPORTING_UAT.STG_STATE_DATA_HOURLY x
 ```
-
+<hr/>
 state file daily generation MU data is present in ```REPORTING_UAT.STATE_ENTITIES_GENERATION``` table
 ```sql
 SELECT x.* FROM REPORTING_UAT.STATE_ENTITIES_GENERATION x
