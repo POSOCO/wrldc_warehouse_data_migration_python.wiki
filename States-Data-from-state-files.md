@@ -7,5 +7,10 @@ WHERE x.REGION_ID IN (4)
 state file hourly data is present in ```REPORTING_UAT.STG_STATE_DATA_HOURLY``` table
 ```sql
 SELECT x.* FROM REPORTING_UAT.STG_STATE_DATA_HOURLY x
-ORDER BY x.DATE_KEY DESC,x.HOUR_ID
+```
+
+state file daily generation MU data is present in ```REPORTING_UAT.STATE_ENTITIES_GENERATION``` table
+```sql
+SELECT x.* FROM REPORTING_UAT.STATE_ENTITIES_GENERATION x
+ORDER BY x.DATE_KEY DESC
 ```
